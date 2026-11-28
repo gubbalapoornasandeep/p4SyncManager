@@ -1,0 +1,6 @@
+*.pdb
+*.log
+*_config.json
+.vs/
+bin/
+obj/
